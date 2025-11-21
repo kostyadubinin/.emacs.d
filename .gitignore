@@ -1,0 +1,17 @@
+# Auto-generated files
+.emacs.desktop
+.emacs.desktop.lock
+auto-save-list/
+recentf
+ido.last
+transient/
+
+# Package installation directory (packages get installed automatically)
+elpa/
+
+# Backup files
+*~
+\#*#
+
+# Custom variables that might differ between machines
+custom.el
